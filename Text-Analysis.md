@@ -15,7 +15,7 @@ Dataset consists of articles from popular blog-sites. More specifically their Ti
   <li>Language: Python 3.7</li>
   <li>Tools: NLTK, Sklearn's TFIDF Feature Extraction and Pickling</li>
 </ul>
-A <a href='https://github.com/MSPC-Tech/Lexicon-The-Auto-Tagger/tree/master/project_high/Model'>language processing model</a> was trained on the text features generated from our corpus. It was trained such that it can transform any new text and predict, or more accurately - suggest tags that can be associated with it. The tags from these are limited and the vocabulary of the model is totally dependent on the dataset which also is limited. To overcome this we have a more basic model for assistance.<br>
+A <a href='https://github.com/MSPC-Tech/Lexicon-The-Auto-Tagger/tree/master/project_high/Model'>language processing model</a> was trained on the text features generated from our corpus. It was trained such that it can transform any new text and predict, or more accurately - suggest tags that it can be associated with. The tags from these are limited and the vocabulary of the model is totally dependent on the dataset which also is limited. To overcome this we have a more basic model for assistance.<br>
 A model based on the frequency distribution of words in any new text calculates the most occurring terms and cross-references it with the tags available in our dataset. If the recurring terms or topics are relevant as tags, those are suggested as well.<br>
 Lastly, any relevant tags or topics present in the title of the article are added to the mix as well.<br>
 A collection of these tags are suggested to the user through the Browser Extension.
