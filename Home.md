@@ -1,3 +1,5 @@
+For instructions to install and use, please follow the <a href='https://github.com/MSPC-Tech/Lexicon-The-Auto-Tagger/blob/master/README.md'>Readme</a>.
+
 ## Index
 
 <ul>
