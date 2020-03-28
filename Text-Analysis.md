@@ -1,10 +1,8 @@
-### API
+### Data
 <ul>
-  <li>IDE: Visual Studio Code 1.43.2.0 and PowerShell 7.0.0-preview.2
-  <li>Language: Python 3.7
-  <li>Routing: Flask Micro-Web Framework</li>
-  <li>Hosted: Heroku (through heroku-git CLI)</li> 
- </li>
+ <li>Dataset consists of articles from popular blog-sites. More specifically their Title, Body and Tags.
+This was used to create a corpora of nearly 19,000 articles. All the data was scraped using the <a href='https://github.com/MSPC-Tech/Lexicon-The-Auto-Tagger/tree/master/project_high/Webscraper'>Webscraper</a></li>
+
 </ul>
 
 ### Popup
