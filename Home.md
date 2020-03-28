@@ -13,7 +13,7 @@
   <li>Popup</li>
  </ul>
  </li>
- <li><a href='https://github.com/MSPC-Tech/Lexicon-The-Auto-Tagger/wiki/Extension'>Design<a>
+ <li><a href='https://github.com/MSPC-Tech/Lexicon-The-Auto-Tagger/wiki/Design'>Design<a>
   <ul>
   <li>User Interface</li>
   <li>Logo</li>
